@@ -4,7 +4,7 @@ A beautiful and responsive bakery website showcasing a variety of delicious bake
 
 ## 🌐 Live Website
 
-[Visit Sweet Bakery Website](https://github.com/monika-M14)
+[Visit Sweet Bakery Website](http://localhost:8000/)
 
 ## 📌 Project Overview
 
